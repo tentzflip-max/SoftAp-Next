@@ -1,0 +1,9 @@
+SoftAp Next is an independent derivative of XhyEax/SoftApHelper.
+Upstream commit 331f17a5215e8f3e3e3414e512c9fa4aded3b10b
+Copyright (c) 2026 XhyEax. MIT license in LICENSE.
+
+AndroidX, Kotlin, Gradle, libxposed API and service, and Miuix are distributed under Apache 2.0.
+https://github.com/compose-miuix-ui/miuix
+https://github.com/libxposed/api
+https://github.com/libxposed/service
+See app/src/main/assets/Apache-2.0.txt and the corresponding dependency notices.
